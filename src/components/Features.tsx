@@ -6,7 +6,6 @@
 import React from 'react';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 import SectionTitle from './ui/SectionTitle';
-import { CheckIcon } from './icons';
 
 interface Feature {
   icon: React.ReactNode;

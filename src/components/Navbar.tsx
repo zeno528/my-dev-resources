@@ -275,7 +275,9 @@ const Navbar: React.FC = () => {
         >
           <div className="max-w-[980px] mx-auto px-6 h-full flex items-center">
             {/* 搜索图标 */}
-            <SearchIcon className="w-4 h-4 mr-3" style={{ color: 'rgba(0, 0, 0, 0.5)' }} />
+            <span style={{ color: 'rgba(0, 0, 0, 0.5)' }} className="mr-3">
+              <SearchIcon className="w-4 h-4" />
+            </span>
 
             {/* 搜索输入框 */}
             <input
