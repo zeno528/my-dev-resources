@@ -26,6 +26,7 @@ const Navbar: React.FC = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const searchInputRef = useRef<HTMLInputElement>(null);
+  const searchContainerRef = useRef<HTMLDivElement>(null);
 
   const toggleMobileMenu = useCallback(() => {
     setIsMobileMenuOpen(prev => !prev);
@@ -58,6 +59,27 @@ const Navbar: React.FC = () => {
     };
     window.addEventListener('keydown', handleEscape);
     return () => window.removeEventListener('keydown', handleEscape);
+  }, [isSearchOpen, closeSearch]);
+
+  // 点击外部关闭搜索框
+  useEffect(() => {
+    const handleClickOutside = (e: MouseEvent) => {
+      // 检查点击目标是否在搜索框容器外
+      if (
+        searchContainerRef.current &&
+        !searchContainerRef.current.contains(e.target as Node)
+      ) {
+        closeSearch();
+      }
+    };
+
+    // 只在搜索框打开时添加监听
+    if (isSearchOpen) {
+      document.addEventListener('mousedown', handleClickOutside);
+      return () => {
+        document.removeEventListener('mousedown', handleClickOutside);
+      };
+    }
   }, [isSearchOpen, closeSearch]);
 
   return (
@@ -241,7 +263,8 @@ const Navbar: React.FC = () => {
       {/* 搜索展开层 - 苹果风格 */}
       {isSearchOpen && (
         <div
-          className="fixed top-0 left-0 right-0 z-[9998]"
+          ref={searchContainerRef}
+          className="fixed top-0 left-0 right-0 z-[99999]"
           style={{
             background: 'rgba(255, 255, 255, 0.95)',
             backdropFilter: 'saturate(1.8) blur(20px)',
