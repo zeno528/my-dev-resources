@@ -27,7 +27,7 @@ const latestResources: Resource[] = [
     description: '极速前端构建工具，开箱即用',
     category: '前端开发',
     url: 'https://vitejs.dev',
-    addedDate: '2024-01-10'
+    addedDate: '2026-01-10'
   },
   {
     id: '2',
@@ -35,7 +35,7 @@ const latestResources: Resource[] = [
     description: '高质量 React 组件库，可定制',
     category: 'UI 组件',
     url: 'https://ui.shadcn.com',
-    addedDate: '2024-01-09'
+    addedDate: '2026-01-09'
   },
   {
     id: '3',
@@ -43,7 +43,7 @@ const latestResources: Resource[] = [
     description: 'JavaScript 的超集，类型安全',
     category: '编程语言',
     url: 'https://www.typescriptlang.org',
-    addedDate: '2024-01-08'
+    addedDate: '2026-01-08'
   },
   {
     id: '4',
@@ -51,7 +51,7 @@ const latestResources: Resource[] = [
     description: '原子化 CSS 框架，快速开发',
     category: 'CSS 框架',
     url: 'https://tailwindcss.com',
-    addedDate: '2024-01-07'
+    addedDate: '2026-01-07'
   },
   {
     id: '5',
@@ -59,7 +59,7 @@ const latestResources: Resource[] = [
     description: 'React 全栈框架，Server Components',
     category: '前端框架',
     url: 'https://nextjs.org',
-    addedDate: '2024-01-06'
+    addedDate: '2026-01-06'
   },
   {
     id: '6',
@@ -67,7 +67,7 @@ const latestResources: Resource[] = [
     description: '现代化数据库 ORM，类型安全',
     category: '后端开发',
     url: 'https://www.prisma.io',
-    addedDate: '2024-01-05'
+    addedDate: '2026-01-05'
   },
   // 第2页资源
   {
@@ -76,7 +76,7 @@ const latestResources: Resource[] = [
     description: '强大的数据同步库，状态管理',
     category: '前端开发',
     url: 'https://tanstack.com/query/latest',
-    addedDate: '2024-01-04'
+    addedDate: '2026-01-04'
   },
   {
     id: '8',
@@ -84,7 +84,7 @@ const latestResources: Resource[] = [
     description: '轻量级状态管理库',
     category: '前端开发',
     url: 'https://zustand-demo.pmnd.rs',
-    addedDate: '2024-01-03'
+    addedDate: '2026-01-03'
   },
   {
     id: '9',
@@ -92,7 +92,7 @@ const latestResources: Resource[] = [
     description: '开源 Firebase 替代方案',
     category: '后端开发',
     url: 'https://supabase.com',
-    addedDate: '2024-01-02'
+    addedDate: '2026-01-02'
   },
   {
     id: '10',
@@ -100,7 +100,7 @@ const latestResources: Resource[] = [
     description: '极速 JavaScript 运行时',
     category: '编程语言',
     url: 'https://bun.sh',
-    addedDate: '2024-01-01'
+    addedDate: '2026-01-01'
   },
   {
     id: '11',
@@ -108,7 +108,7 @@ const latestResources: Resource[] = [
     description: '极速代码格式化和检查工具',
     category: '开发工具',
     url: 'https://biomejs.dev',
-    addedDate: '2023-12-31'
+    addedDate: '2025-12-31'
   },
   {
     id: '12',
@@ -116,7 +116,7 @@ const latestResources: Resource[] = [
     description: 'Webpack 的新一代打包工具',
     category: '前端开发',
     url: 'https://turbo.build/pack',
-    addedDate: '2023-12-30'
+    addedDate: '2025-12-30'
   },
   // 第3页资源
   {
@@ -125,7 +125,7 @@ const latestResources: Resource[] = [
     description: '基于 Tailwind 的组件库',
     category: 'UI 组件',
     url: 'https://daisyui.com',
-    addedDate: '2023-12-29'
+    addedDate: '2025-12-29'
   },
   {
     id: '14',
@@ -133,7 +133,7 @@ const latestResources: Resource[] = [
     description: '现代静态网站生成器',
     category: '前端框架',
     url: 'https://astro.build',
-    addedDate: '2023-12-28'
+    addedDate: '2025-12-28'
   },
   {
     id: '15',
@@ -141,7 +141,7 @@ const latestResources: Resource[] = [
     description: '类型安全的 API 层',
     category: '后端开发',
     url: 'https://trpc.io',
-    addedDate: '2023-12-27'
+    addedDate: '2025-12-27'
   },
   {
     id: '16',
@@ -149,7 +149,7 @@ const latestResources: Resource[] = [
     description: '极速轻量级 Web 框架',
     category: '后端开发',
     url: 'https://hono.dev',
-    addedDate: '2023-12-26'
+    addedDate: '2025-12-26'
   },
   {
     id: '17',
@@ -157,7 +157,7 @@ const latestResources: Resource[] = [
     description: '安全的 JavaScript 运行时',
     category: '编程语言',
     url: 'https://deno.com',
-    addedDate: '2023-12-25'
+    addedDate: '2025-12-25'
   },
   {
     id: '18',
@@ -165,7 +165,7 @@ const latestResources: Resource[] = [
     description: '类型安全的 ORM，类似 SQL',
     category: '后端开发',
     url: 'https://orm.drizzle.team',
-    addedDate: '2023-12-24'
+    addedDate: '2025-12-24'
   },
   // 第4页资源
   {
@@ -174,7 +174,7 @@ const latestResources: Resource[] = [
     description: '无需框架的交互式 Web',
     category: '前端开发',
     url: 'https://htmx.org',
-    addedDate: '2023-12-23'
+    addedDate: '2025-12-23'
   },
   {
     id: '20',
@@ -182,7 +182,7 @@ const latestResources: Resource[] = [
     description: '轻量级 JavaScript 框架',
     category: '前端框架',
     url: 'https://alpinejs.dev',
-    addedDate: '2023-12-22'
+    addedDate: '2025-12-22'
   },
   {
     id: '21',
@@ -190,7 +190,7 @@ const latestResources: Resource[] = [
     description: '实时协作服务器平台',
     category: '后端开发',
     url: 'https://partykit.io',
-    addedDate: '2023-12-21'
+    addedDate: '2025-12-21'
   },
   {
     id: '22',
@@ -198,7 +198,7 @@ const latestResources: Resource[] = [
     description: '可观测性工具链标准',
     category: '开发工具',
     url: 'https://opentelemetry.io',
-    addedDate: '2023-12-20'
+    addedDate: '2025-12-20'
   },
   {
     id: '23',
@@ -206,7 +206,7 @@ const latestResources: Resource[] = [
     description: '构建 LLM 应用的框架',
     category: 'AI 工具',
     url: 'https://js.langchain.com',
-    addedDate: '2023-12-19'
+    addedDate: '2025-12-19'
   },
   {
     id: '24',
@@ -214,7 +214,7 @@ const latestResources: Resource[] = [
     description: '构建 AI 应用的工具包',
     category: 'AI 工具',
     url: 'https://sdk.vercel.ai',
-    addedDate: '2023-12-18'
+    addedDate: '2025-12-18'
   }
 ];
 
@@ -236,21 +236,13 @@ const LatestResources: React.FC = () => {
   const endIndex = startIndex + ITEMS_PER_PAGE;
   const currentResources = latestResources.slice(startIndex, endIndex);
 
-  // 翻页函数 - 极简响应
+  // 翻页函数 - 极简响应，不强制滚动
   const goToPage = (page: number) => {
     // 如果点击的是当前页，不做任何操作
     if (page === currentPage) return;
 
-    // 立即切换页面
+    // 立即切换页面，保持页面位置不变
     setCurrentPage(page);
-
-    // 滚动到资源区域顶部
-    setTimeout(() => {
-      sectionRef.current?.scrollIntoView({
-        behavior: 'smooth',
-        block: 'start'
-      });
-    }, 50);
   };
 
   const goToPreviousPage = () => {
